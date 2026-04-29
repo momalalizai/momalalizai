@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Momal Khan 👋
 
-<!--
-**momalalizai/momalalizai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a multidisciplinary developer with a background in Electrical Engineering and Media Technology, focused on building interactive systems, simulations, and practical software solutions.
 
-Here are some ideas to get you started:
+## Areas of Interest
+- Unity Game Development
+- VR / AR Experiences
+- Multiplayer Simulations
+- Embedded Systems
+- Human-Centered Technology
+- Technical Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+🚀 Digital Astronaut – Multiplayer VR mission simulator  
+🎧 VR Audio Guidance – Navigation in obscured environments  
+🎳 AR Bowling Arena – Multiplayer AR prototype  
+🔌 Embedded Systems Projects – Arduino & electronics prototypes
+
+## Skills
+Unity • C# • C++ • Python • Photon • XR Toolkit • Git • UI/UX • Simulation Design
+
+## Current Focus
+Building portfolio projects and open to opportunities in Germany.
